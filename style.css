@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.colors__sections{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+
+.colors__sections--one{
+    background-color: #E40303;
+}
+.colors__sections--two{
+    background-color: #FF8C00;
+}
+.colors__sections--three{
+    background-color: #FFED00;
+}
+.colors__sections--four{
+    background-color: #008026;
+}
+.colors__sections--five {
+    background-color: #004CFF;
+}
+
+.color {
+    position: relative; 
+    display: flex;     
+    justify-content: center; 
+    align-items: flex-end;   
+}
+.color:hover {
+    transform: scaleX(0.9);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 1px dashed #211f1f;
+}
+
+.color p {
+    position: absolute;
+    bottom: 10px;
+    color: #ffffff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7.6px);
+    -webkit-backdrop-filter: blur(7.6px);
+    border: 1px solid rgba(255, 255, 255, 0.68);
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .colors__sections {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+
+@media (max-width: 480px) {
+    .colors__sections {
+        grid-template-columns: 1fr; 
+    }
+}
